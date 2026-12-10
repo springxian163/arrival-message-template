@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.xlsx
+*.xls
+*.csv
+!examples/*.csv
